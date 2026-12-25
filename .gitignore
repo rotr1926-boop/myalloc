@@ -1,0 +1,13 @@
+build/
+libmyalloc.a
+demo/myalloc_demo
+bench/bench
+tests/test_myalloc
+tests/test_myalloc_debug
+tests/test_myalloc_san
+tests/test_myalloc_san_debug
+*.o
+*.core
+core
+core.[0-9]*
+vgcore.*
